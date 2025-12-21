@@ -1,4 +1,4 @@
-from .models import Movie
+from .models import Movie, Room
 from django_filters import FilterSet
 
 class MovieFilter(FilterSet):
